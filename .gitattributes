@@ -1,100 +1,36 @@
-# ====================
-# PRIMARY LANGUAGE
-# ====================
-
-# Java files - main project language
-*.java linguist-language=Java
-
-# ====================
-# VENDORED/GENERATED FILES
-# ====================
-
-# JavaScript files - frontend (exclude from language stats)
-*.js linguist-vendored
-
-# HTML files - templates (exclude from language stats)
 *.html linguist-vendored
 *.htm linguist-vendored
 
-# CSS files - static styles (exclude from language stats)
-*.css linguist-vendored
 
-# Image files
+templates/** linguist-vendored
+
+
+*.java linguist-detectable
+
+
+*.css linguist-vendored
+*.js linguist-vendored
 *.png linguist-vendored
 *.jpg linguist-vendored
 *.jpeg linguist-vendored
 *.gif linguist-vendored
 *.svg linguist-vendored
-*.ico linguist-vendored
 
-# Configuration files
+
 *.yml linguist-vendored
 *.yaml linguist-vendored
 *.properties linguist-vendored
 *.xml linguist-vendored
 *.json linguist-vendored
+*.md linguist-vendored
+*.txt linguist-vendored
 *.sql linguist-vendored
-*.graphql linguist-vendored
-*.graphqls linguist-vendored
 
-# Documentation
-*.md linguist-documentation
-*.txt linguist-documentation
-README linguist-documentation
-LICENSE linguist-documentation
-
-# ====================
-# EXCLUDE DIRECTORIES
-# ====================
-
-# Generated files and binaries
 target/ linguist-vendored
 build/ linguist-vendored
-dist/ linguist-vendored
-out/ linguist-vendored
-bin/ linguist-vendored
 *.class linguist-vendored
 *.jar linguist-vendored
 *.war linguist-vendored
 *.ear linguist-vendored
 
-# System and IDE files
-.DS_Store linguist-vendored
-.idea/ linguist-vendored
-*.iml linguist-vendored
-.vscode/ linguist-vendored
-.settings/ linguist-vendored
-.project linguist-vendored
-.classpath linguist-vendored
-
-# ====================
-# EXPLICIT DIRECTORY OVERRIDES
-# ====================
-
-# All files in templates are vendored
-templates/** linguist-vendored
-
-# All files in static are vendored
-static/** linguist-vendored
-
-# ====================
-# ENSURE JAVA COUNTING
-# ====================
-
-# Main Java source code
-src/main/java/** linguist-language=Java
-
-# Test Java source code
-src/test/java/** linguist-language=Java
-
-# ====================
-# LANGUAGE DETECTION CONTROL
-# ====================
-
-# Ensure Java is detectable
-*.java linguist-detectable
-
-# Prevent detection for other file types
-*.html linguist-detectable=false
-*.css linguist-detectable=false
-*.js linguist-detectable=false
+src/main/resources/** linguist-vendored
